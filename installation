@@ -1,0 +1,2 @@
+chmod +x scanner.py
+./scanner.py --host 127.0.0.1 --ports 22,80

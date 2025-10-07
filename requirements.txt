@@ -1,0 +1,5 @@
+# No external Python packages required for the scanner itself (uses stdlib)
+
+
+# Add packages for extended functionality if you want (example):
+# scapy
